@@ -48,12 +48,12 @@ FastAPI, SQLModel, Alembic を使用しています。
 4.  **アプリケーションの実行**:
     Uvicornサーバーを起動します。
     ```bash
-    uvicorn main:app --reload
+    uvicorn main:app --reload --host 0.0.0.0 --port 5000
     ```
 
 5.  **APIドキュメント**:
     サーバー起動後、以下のURLにアクセスすると、Swagger UIでAPIの仕様を確認し、直接テストすることができます。
-    - `http://127.0.0.1:8000/docs`
+    - `http://127.0.0.1:5000/docs`
 
 ## データベーススキーマ
 
