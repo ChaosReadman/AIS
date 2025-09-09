@@ -1,0 +1,10 @@
+psycopg2-binary
+requests
+beautifulsoup4
+selenium
+webdriver-manager
+fastapi
+uvicorn[standard]
+sqlmodel>=0.0.16
+asyncpg
+alembic
